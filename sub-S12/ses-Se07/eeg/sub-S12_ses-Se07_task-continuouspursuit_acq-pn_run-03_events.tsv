@@ -1,0 +1,11 @@
+onset	duration	trial_type	value	sample
+2.36	60.0	trial_start	2	2360
+62.36	0.0	trial_end	1	62360
+65.56	60.0	trial_start	2	65560
+125.56	0.0	trial_end	1	125560
+128.8	59.96	trial_start	2	128800
+188.76	0.0	trial_end	1	188760
+192.0	60.0	trial_start	2	192000
+252.0	0.0	trial_end	1	252000
+255.2	60.04	trial_start	2	255200
+315.24	0.0	trial_end	1	315240

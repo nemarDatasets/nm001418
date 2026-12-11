@@ -1,0 +1,21 @@
+{
+  "TaskName": "continuouspursuit",
+  "Manufacturer": "Compumedics Neuroscan",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 313.0,
+  "RecordingType": "continuous",
+  "EEGReference": "Midline vertex between CZ and CPZ",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 62,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "SynAmps 2/RT (64-channel Quik-Cap, 62 active electrodes)",
+  "SoftwareVersions": "Neuroscan Acquire & BCI2000 (BCPy2000)",
+  "TaskDescription": "2D motor-imagery continuous pursuit cursor tracking (TransferLearning substudy, decoder=Chance)."
+}

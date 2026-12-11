@@ -1,0 +1,12 @@
+# EEG-BCI Dataset for "Continuous Tracking using Deep Learning-based Decoding for Non-invasive Brain-Computer Interface"
+
+Source repository: https://kilthub.cmu.edu/articles/dataset/EEG-BCI_Dataset_for_Continuous_Tracking_using_Deep_Learning-based_Decoding_for_Non-invasive_Brain-Computer_Interface_/25360300/1 (`doi:10.1184/R1/25360300.v1`, Version `1`, Licence: `CC-BY-4.0`).
+Companion publication: Forenzo, D., Zhu, H., Shanahan, J., Lim, J., & He, B. (2024), *Continuous tracking using deep learning-based decoding for noninvasive brain–computer interface*, PNAS Nexus, 3(4), pgae145 (`doi:10.1093/pnasnexus/pgae145`).
+
+## Scope of This BIDS Conversion
+- **Participants**: 28 healthy human participants (`sub-S01`..`sub-S14` Main 8-session substudy; `sub-S15`..`sub-S28` Transfer Learning 4-session substudy).
+- **Continuous EEG Recordings**: 2178 62-channel 1,000 Hz Compumedics Neuroscan Quik-Cap (`SynAmps 2/RT`, `M1`/`M2` mastoids not recorded upstream) EEG runs (`eeg/*_task-continuouspursuit_acq-*_run-*_eeg.edf`) totaling **192.2914 hours** across online decoders (`acq-ar`, `acq-eg`, `acq-pn`, `acq-dl`, `acq-tl`, `acq-cl`, `acq-chance`) with 60-second `TrialStart`/`TrialEnd` annotations.
+- **Upstream Notes & Omitted Auxiliary Fields**: Auxiliary 25 Hz 2D screen-coordinate vectors (`cursorpos`, `targetpos`, `cursorvel`, `postimes`) inside the MATLAB `.mat` structs and `README.pdf` remain at `doi:10.1184/R1/25360300.v1`; six runs documented in `README.pdf` as uncollected during live experiments (`S02 Se04 PN R02-04`, `S07 Se05 AR R03-04`, `S09 Se01 Chance R01`) are absent upstream.
+
+## Ethics
+This study was approved by the Institutional Review Board at Carnegie Mellon University and each subject provided written consent to the protocol before participating.
