@@ -1,0 +1,18 @@
+{
+  "participant_id": {
+    "Description": "Anonymized participant identifier (sub-S01..sub-S28)"
+  },
+  "substudy": {
+    "Description": "Experimental cohort (Main: 8 sessions; TransferLearning: 4 sessions)"
+  },
+  "n_sessions": {
+    "Description": "Number of continuous-pursuit BCI sessions"
+  },
+  "n_eeg_runs": {
+    "Description": "Number of converted 62-channel 1,000 Hz EEG runs"
+  },
+  "duration_hours": {
+    "Description": "Continuous 1,000 Hz EEG recording duration",
+    "Units": "h"
+  }
+}

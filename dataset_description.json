@@ -1,0 +1,26 @@
+{
+  "Name": "EEG-BCI Dataset for \"Continuous Tracking using Deep Learning-based Decoding for Non-invasive Brain-Computer Interface\"",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Dylan Forenzo",
+    "Bin He"
+  ],
+  "HowToAcknowledge": "Please cite Forenzo, D., Zhu, H., Shanahan, J., Lim, J., & He, B. (2024), 'Continuous tracking using deep learning-based decoding for noninvasive brain-computer interface', PNAS Nexus, 3(4), pgae145 (doi:10.1093/pnasnexus/pgae145) and CMU KiltHub v1 (doi:10.1184/R1/25360300.v1).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1093/pnasnexus/pgae145",
+    "https://kilthub.cmu.edu/articles/dataset/EEG-BCI_Dataset_for_Continuous_Tracking_using_Deep_Learning-based_Decoding_for_Non-invasive_Brain-Computer_Interface_/25360300/1"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.1184/R1/25360300.v1",
+      "URL": "https://kilthub.cmu.edu/articles/dataset/EEG-BCI_Dataset_for_Continuous_Tracking_using_Deep_Learning-based_Decoding_for_Non-invasive_Brain-Computer_Interface_/25360300/1",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "This study was approved by the Institutional Review Board at Carnegie Mellon University and each subject provided written consent to the protocol before participating."
+  ]
+}
