@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG-BCI Dataset for \"Continuous Tracking using Deep Learning-based Decoding for Non-invasive Brain-Computer Interface\"",
+  "description": "Continuous 62-channel EEG recordings from 28 healthy participants performing a continuous pursuit (tracking) brain-computer interface task. The data cover a main 8-session substudy and a 4-session transfer learning substudy, with cursor control by several online decoders including deep learning-based decoders. The dataset totals about 192 hours of recordings with 60-second trial annotations and supports research on non-invasive BCI decoding.",
+  "methods_description": "EEG was recorded at 1,000 Hz with a 62-channel Compumedics Neuroscan Quik-Cap and SynAmps 2/RT amplifier. Participants performed continuous pursuit runs of 60-second trials under different online decoders (AR, EG, PN, DL, TL, CL, and chance). The study was approved by the Carnegie Mellon University IRB, and all participants gave written consent.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Dylan Forenzo": {
       "orcid": "0000-0002-2661-7434"
@@ -9,6 +14,30 @@
       "orcid": "0000-0003-2944-8602"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "Deep Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000077321"
+    },
+    {
+      "term": "continuous tracking"
+    },
+    {
+      "term": "transfer learning"
+    },
+    {
+      "term": "motor imagery"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1184/R1/25360300.v1",
@@ -31,46 +60,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG-BCI Dataset for \"Continuous Tracking using Deep Learning-based Decoding for Non-invasive Brain-Computer Interface\"",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "80.00 GB (2179 files)"
   ],
   "formats": [
     ".edf",
+    ".html",
     ".json",
     ".md",
     ".tsv"
-  ],
-  "description": "Continuous EEG recordings from 28 healthy participants performing a continuous cursor-tracking (pursuit) brain-computer interface task. Data were collected over multiple sessions using several online decoders, including deep learning-based decoders, across a main 8-session substudy and a 4-session transfer learning substudy. The dataset totals about 192 hours of 62-channel EEG with trial annotations.",
-  "methods_description": "62-channel EEG was recorded at 1,000 Hz with a Compumedics Neuroscan Quik-Cap and SynAmps 2/RT amplifier. Participants performed 60-second continuous pursuit trials under different online decoders (AR, EG, PN, DL, TL, CL, chance). Trial start and end events are annotated.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "deep learning"
-    },
-    {
-      "term": "continuous tracking"
-    },
-    {
-      "term": "noninvasive BCI"
-    },
-    {
-      "term": "transfer learning"
-    }
   ],
   "source_hash": "c175f857b036fd54d24df0478dd5efb0bdac3e8df9fbc1ef457ffce6ce017096"
 }
