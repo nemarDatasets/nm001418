@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-BCI Dataset for \"Continuous Tracking using Deep Learning-based Decoding for Non-invasive Brain-Computer Interface\"",
-  "description": "Continuous 62-channel EEG recordings from 28 healthy participants performing a continuous pursuit (tracking) brain-computer interface task. The data cover a main 8-session substudy and a 4-session transfer learning substudy, with cursor control by several online decoders including deep learning-based decoders. The dataset totals about 192 hours of recordings with 60-second trial annotations and supports research on non-invasive BCI decoding.",
-  "methods_description": "EEG was recorded at 1,000 Hz with a 62-channel Compumedics Neuroscan Quik-Cap and SynAmps 2/RT amplifier. Participants performed continuous pursuit runs of 60-second trials under different online decoders (AR, EG, PN, DL, TL, CL, and chance). The study was approved by the Carnegie Mellon University IRB, and all participants gave written consent.",
+  "description": "This dataset contains continuous 62-channel scalp EEG recorded at 1,000 Hz from 28 healthy participants performing a continuous pursuit task with a non-invasive brain-computer interface. Participants took part in either an 8-session main substudy or a 4-session transfer-learning substudy. Online decoders included deep learning-based, autoregressive, and chance-level control conditions, with 60-second trials. The data comprise 2178 runs totaling about 192 hours.",
+  "methods_description": "EEG was recorded with a Compumedics Neuroscan Quik-Cap and SynAmps 2/RT amplifier (62 channels, 1,000 Hz; M1/M2 mastoids not recorded). Each run contains 60-second trials marked by TrialStart/TrialEnd annotations, and runs were performed under different online decoders (ar, eg, pn, dl, tl, cl, chance).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,10 +32,10 @@
       "term": "continuous tracking"
     },
     {
-      "term": "transfer learning"
+      "term": "continuous pursuit"
     },
     {
-      "term": "motor imagery"
+      "term": "transfer learning"
     }
   ],
   "related_identifiers": [
@@ -73,7 +73,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "c175f857b036fd54d24df0478dd5efb0bdac3e8df9fbc1ef457ffce6ce017096"
+  "source_hash": "e97bece868b86762c5949f2342fcbdb01dde538dff8b02bccc0f6ca9423c473b"
 }
