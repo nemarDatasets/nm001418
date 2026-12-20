@@ -1,3 +1,6 @@
+1.0.2	2026-12-20
+	- Synchronized README.md with the verified 168 sessions (`ses-Se01`..`ses-Se08`) and the on-disk file layout, including scans.tsv and events.json.
+
 1.0.1	2026-12-20
 	- Wrote official CC-BY-4.0 LICENSE legal text, added Recording Summary and File Organization section to README.md, and formatted CHANGES with tabs.
 

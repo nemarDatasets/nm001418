@@ -14,10 +14,45 @@ This study was approved by the Institutional Review Board at Carnegie Mellon Uni
 ## Recording Summary & File Organization
 
 - **Participants**: 28 (`sub-S01`..`sub-S28`)
-- **Sessions**: 8 session labels (`ses-01`..`ses-08`; 8 sessions for `sub-S01`..`sub-S14`, 4 sessions for `sub-S15`..`sub-S28`)
+- **Sessions**: 168 sessions (`ses-Se01`..`ses-Se08`; 8 sessions for `sub-S01`..`sub-S14`, 4 sessions for `sub-S15`..`sub-S28`)
 - **Recordings**: 2178 continuous EDF files (`task-continuouspursuit`, 192.2914 h total)
 - **Channels & Sampling Rate**: 62 EEG channels per recording at 1000 Hz
-- **Files**:
-  - `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, `README.md`
-  - `sub-S*/ses-*/eeg/`: continuous EDF recordings (`_eeg.edf`) and BIDS sidecars (`_eeg.json`, `_channels.tsv`, `_events.tsv`)
-  - `derivatives/neuralreport/`: NeuralReport QC outputs shipped with this release
+
+### Directory layout
+
+The repository contains these dataset files and directories:
+
+```text
+.
+├── .bidsignore
+├── .gitattributes
+├── .gitignore
+├── CHANGES
+├── LICENSE
+├── README.md
+├── dataset_description.json
+├── participants.json
+├── participants.tsv
+├── .nemar/metadata.json
+├── sub-S01/ .. sub-S14/
+│   └── ses-Se01/ .. ses-Se08/   (8 sessions per subject)
+│       ├── sub-S*_ses-Se*_scans.tsv
+│       └── eeg/                 (the five files below per recording)
+│           ├── *_eeg.edf
+│           ├── *_eeg.json
+│           ├── *_channels.tsv
+│           ├── *_events.tsv
+│           └── *_events.json
+├── sub-S15/ .. sub-S28/
+│   └── ses-Se01/ .. ses-Se04/   (4 sessions per subject)
+│       ├── sub-S*_ses-Se*_scans.tsv
+│       └── eeg/                 (same five recording file patterns)
+└── derivatives/neuralreport/
+    ├── README.md
+    ├── dataset_description.json
+    ├── report.html
+    └── summary.json
+```
+
+There are 2,178 matching recording sets, each containing the EDF and four BIDS
+sidecars shown above, and 168 session-level `scans.tsv` files.
