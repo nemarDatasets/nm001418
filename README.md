@@ -10,3 +10,14 @@ Companion publication: Forenzo, D., Zhu, H., Shanahan, J., Lim, J., & He, B. (20
 
 ## Ethics
 This study was approved by the Institutional Review Board at Carnegie Mellon University and each subject provided written consent to the protocol before participating.
+
+## Recording Summary & File Organization
+
+- **Participants**: 28 (`sub-S01`..`sub-S28`)
+- **Sessions**: 8 session labels (`ses-01`..`ses-08`; 8 sessions for `sub-S01`..`sub-S14`, 4 sessions for `sub-S15`..`sub-S28`)
+- **Recordings**: 2178 continuous EDF files (`task-continuouspursuit`, 192.2914 h total)
+- **Channels & Sampling Rate**: 62 EEG channels per recording at 1000 Hz
+- **Files**:
+  - `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, `README.md`
+  - `sub-S*/ses-*/eeg/`: continuous EDF recordings (`_eeg.edf`) and BIDS sidecars (`_eeg.json`, `_channels.tsv`, `_events.tsv`)
+  - `derivatives/neuralreport/`: NeuralReport QC outputs shipped with this release

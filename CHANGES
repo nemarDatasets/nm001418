@@ -1,2 +1,5 @@
-1.0.0 2026-12-11
-  - Initial BIDS EDF conversion (28 participants, 2178 EEG runs, 192.2914 hours) from CMU KiltHub doi:10.1184/R1/25360300.v1 (CC-BY-4.0).
+1.0.1	2026-12-20
+	- Wrote official CC-BY-4.0 LICENSE legal text, added Recording Summary and File Organization section to README.md, and formatted CHANGES with tabs.
+
+1.0.0	2026-12-11
+	- Initial BIDS EDF conversion (28 participants, 2178 EEG runs, 192.2914 hours) from CMU KiltHub doi:10.1184/R1/25360300.v1 (CC-BY-4.0).
