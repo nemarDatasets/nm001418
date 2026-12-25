@@ -1,5 +1,5 @@
 1.0.3	2026-12-25
-	- Re-verified release metadata, session inventory, and citation links against the CMU KiltHub v1 source record (doi:10.1184/R1/25360300.v1) and bumped Version to 1.0.3.
+	- Re-verified release metadata, session inventory, and citation links against the CMU KiltHub v1 source record (doi:10.1184/R1/25360300.v1).
 
 1.0.2	2026-12-20
 	- Synchronized README.md with the verified 168 sessions (`ses-Se01`..`ses-Se08`) and the on-disk file layout, including scans.tsv and events.json.
