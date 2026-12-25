@@ -1,7 +1,7 @@
 {
   "Name": "EEG-BCI Dataset for \"Continuous Tracking using Deep Learning-based Decoding for Non-invasive Brain-Computer Interface\"",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
