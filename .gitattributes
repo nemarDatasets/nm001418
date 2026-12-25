@@ -10,3 +10,4 @@ participants.tsv annex.largefiles=nothing
 *_electrodes.tsv annex.largefiles=nothing
 *_beh.tsv annex.largefiles=nothing
 *.md annex.largefiles=nothing
+derivatives/neuralreport/** annex.largefiles=nothing
