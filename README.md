@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001418-blue)](https://doi.org/10.82901/nemar.nm001418)
+
 # EEG-BCI Dataset for "Continuous Tracking using Deep Learning-based Decoding for Non-invasive Brain-Computer Interface"
 
 Source repository: https://kilthub.cmu.edu/articles/dataset/EEG-BCI_Dataset_for_Continuous_Tracking_using_Deep_Learning-based_Decoding_for_Non-invasive_Brain-Computer_Interface_/25360300/1 (`doi:10.1184/R1/25360300.v1`, Version `1`, Licence: `CC-BY-4.0`).
