@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-BCI Dataset for \"Continuous Tracking using Deep Learning-based Decoding for Non-invasive Brain-Computer Interface\"",
-  "description": "EEG recordings from 28 healthy participants performing a continuous pursuit task with a non-invasive brain-computer interface driven by online decoders, including deep learning-based decoding. The dataset comprises 2178 runs of 62-channel, 1,000 Hz EEG (about 192 hours) across a main 8-session substudy and a 4-session transfer learning substudy. It supports research on continuous BCI control and decoding.",
-  "methods_description": "62-channel EEG was recorded at 1000 Hz with a Compumedics Neuroscan Quik-Cap and SynAmps 2/RT amplifier while participants performed 60-second continuous pursuit trials under different online decoders (AR, EG, PN, DL, TL, CL, chance). Trials are marked with TrialStart/TrialEnd annotations.",
+  "description": "This dataset contains continuous EEG recordings from 28 healthy participants performing a 2D continuous pursuit (tracking) brain-computer interface task. Sessions compared online decoders, including deep learning-based, transfer learning, and chance-level control decoders, using 62-channel EEG sampled at 1000 Hz. It totals about 192 hours across 2178 runs, with 60-second trials, and supports research on non-invasive BCI decoding.",
+  "methods_description": "62-channel EEG was recorded at 1000 Hz with a Compumedics Neuroscan Quik-Cap and SynAmps 2/RT amplifier. Participants completed continuous cursor-tracking runs of 60-second trials under different online decoders. The main substudy had 8 sessions per subject (S01-S14) and the transfer learning substudy had 4 sessions per subject (S15-S28).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f5f07ad84b3907655399b4628f768bfdc0b88390b0aa6a79bf23c9e8a556ef32"
+  "source_hash": "c63de7b3947538ee2a76297955f3d2737776fc5205a4752c617014c48f2bdf0c"
 }
